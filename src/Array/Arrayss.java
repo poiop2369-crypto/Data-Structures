@@ -45,7 +45,7 @@ public void update(int []a,int index, int nvalue){
         else{
             a[index]=0;}
 
-    } //{1,5,7,2,2}    1,4,5,7,-77788877777  //4
+    }
     public void shift_left_delete(int []a, int index){
     for(int i=index; i<a.length-1;i++){
         a[i]=a[i+1];
@@ -61,18 +61,14 @@ public void update(int []a,int index, int nvalue){
         }
         return -1;
     }
-
-
-
-    //a={1,3,4,5,6,12,17,18}     s=17  f=6  l=7
     public int binarySearch(int []a, int svalue, int findex, int lindex){
 
     while (findex<=lindex){
-    int mid =(findex+lindex)/2;  //6
+    int mid =(findex+lindex)/2;
     if(svalue==a[mid])
         return mid;
     if(svalue>a[mid])
-        findex=mid+1;  //6
+        findex=mid+1;
     if(svalue<a[mid])
         lindex=mid-1;
     }
@@ -82,11 +78,11 @@ public void update(int []a,int index, int nvalue){
         int findex=0,  lindex=a.length-1;
 
         while (findex<=lindex){
-            int mid =(findex+lindex)/2;  //6
+            int mid =(findex+lindex)/2;
             if(svalue==a[mid])
                 return mid;
             if(svalue>a[mid])
-                findex=mid+1;  //6
+                findex=mid+1;
             if(svalue<a[mid])
                 lindex=mid-1;
         }
